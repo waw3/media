@@ -4,3 +4,5 @@ config
 metadata
 *.swp
 *~
+config.bat
+node_modules
